@@ -1,0 +1,46 @@
+body {
+  background: white;
+  font-family: sans-serif;
+  color: #333333;
+}
+
+footer {
+  background-color: #E6E6E6;
+  color: dimgray;
+}
+
+h2 {
+  text-decoration: underline;
+}
+
+a:hover {
+  color: red;
+}
+
+#introduction {
+  background-color: #FFF9D6;
+}
+
+#basics-html {
+  background-color: #D6F5D6;
+}
+
+#basics-css {
+  background-color: #FFE6F2;
+}
+
+#links {
+  background-color: #D0E7FF;
+}
+
+#introduction h3 {
+  color:navy;
+}
+
+#basics-html h3 {
+  color: maroon;
+}
+
+#basics-css h3 {
+  color: darkgreen;
+}
